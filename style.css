@@ -1,0 +1,42 @@
+#first-div{
+    border-color: #008cfb;
+    border-width: 10px;
+    border-style: solid;
+    width: 1100px;
+    display: inline-block;
+    background-color: #d0e0ea;
+}
+#title{
+    font-size: 50px;
+    font-style: italic;
+    text-align: center;
+}
+.images{
+    margin: auto auto 20px 120px ;
+}
+.images:hover{
+    border-radius: 50%;
+    box-shadow: 6px 8px 20px rgba(0,0,0,0.5);
+}
+#score-div{
+    vertical-align: top;
+    border-color: #008cfb;
+    border-width: 10px;
+    border-style: solid;
+    display: inline-block;
+    width: 362px;
+    height: 705px;
+    background-color : #d0e0ea;
+}
+.h3{
+    display: inline-block;
+    font-size: 40px;
+    padding-left: 20px;
+}
+.point{
+    font-size: 45px;
+    padding-left: 10px;
+    display: inline-block;
+    margin-right : 5px;
+}
+

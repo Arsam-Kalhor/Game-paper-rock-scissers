@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+  <div id="first-div">
+      <h1 id="title" > Choose your weapon</h1>
+      <div>
+          <img src="images/paper.png" class="images" id="paper">
+          <img src="images/rock.png" class="images" id="rock">
+          <img src="images/scissors.png" class="images" id="scissors">
+      </div>
+<!--      user-->
+      <div style="display: inline-block;">
+          <h3 id="choose-title" style="font-size: 40px; margin-left: 45px; "></h3>
+          <img src="" style="margin-left: 100px" id="user-choose">
+      </div>
+<!--      cpu-->
+      <div style="font-size: 40px; display: inline-block;">
+          <h2 align="center" style="font-size: 40px; margin-left: 350px" id="cpu-title"></h2>
+          <img src="" style="margin-left: 420px" id="cpu-choose">
+      </div>
+
+  </div>
+  <div id="score-div">
+    <h2 align="center" style="font-size: 40px">points:</h2>
+      <h3 class="h3">CPU:</h3>
+      <p class="point">0</p>
+      <h3 class="h3">User:</h3>
+      <p class="point">0</p>
+  </div>
+    <script src = "script.js"></script>
+    </body>
+</html>
